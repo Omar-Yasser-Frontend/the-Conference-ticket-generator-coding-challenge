@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Conference ticket generator</title>
+
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <main>
+      <div class="form-container">
+        <div>
+          <img
+            class="logo"
+            src="./assets/images/logo-full.svg"
+            alt="website's logo"
+          />
+        </div>
+        <h1 class="title">Your Journey to Coding Conf 2025 Starts Here!</h1>
+        <p>Secure your spot at next year's biggest coding conference.</p>
+        <form>
+          <label for="upload-image">
+            <p class="upload-head">Upload Avatar</p>
+            <div class="upload-img-holder">
+              <div class="upload-icon-holder">
+                <img
+                  id="image-holder"
+                  src="./assets//images/icon-upload.svg"
+                  alt=""
+                />
+              </div>
+              <p>Drag and drop or click to upload</p>
+            </div>
+            <input id="upload-image" type="file" accept="image/*" />
+            <div id="upload-overlay" class="upload-overlay"></div>
+          </label>
+          <p class="error"></p>
+          <p class="upload-info">
+            <img src="./assets/images/icon-info.svg" alt="" />
+            <span>Upload your photo (JPG or PNG, max size: 500KB).</span>
+          </p>
+
+          <div>
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" />
+            <p class="error"></p>
+
+            <label for="email-address">Email Address</label>
+            <input
+              type="text"
+              id="email-address"
+              placeholder="example@email.com"
+            />
+            <p class="error"></p>
+
+            <label for="github-username">Github Username</label>
+            <input
+              type="text"
+              id="github-username"
+              placeholder="@yourusername"
+            />
+            <p class="error"></p>
+
+            <input type="submit" value="Generate My Ticket" />
+          </div>
+        </form>
+      </div>
+    </main>
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </div>
+    <div class="squiggly-img">
+      <img
+        src="./assets/images/pattern-squiggly-line-bottom-desktop.svg"
+        alt=""
+      />
+    </div>
+    <div class="line-top">
+      <img src="./assets/images/pattern-squiggly-line-top.svg" alt="" />
+    </div>
+    <div class="lines">
+      <img src="./assets/images/pattern-lines.svg" alt="" />
+    </div>
+    <div class="circle">
+      <img src="./assets/images/pattern-circle.svg" alt="" />
+    </div>
+
+    <template class="image-upload">
+      <div>
+        <button class="transparent-btn" type="button">Remove Image</button>
+        <!-- <button class="transparent-btn" type="button">changeImage</button> -->
+      </div>
+    </template>
+
+    <template>
+      <main>
+        <div class="form-container">
+          <div>
+            <img
+              class="logo"
+              src="./assets/images/logo-full.svg"
+              alt="website's logo"
+            />
+          </div>
+          <h1 class="title">
+            Congrats,
+            <span class="fullname">placeholder</span>! Your ticket is ready.
+          </h1>
+          <p class="head-p">
+            We've emailed your ticket to
+            <span id="email">placeholder</span>
+            and will send updates in the run up to the event.
+          </p>
+
+          <div class="ticket-container">
+            <div>
+              <div class="ticket-head-container">
+                <div>
+                  <img
+                    src="./assets/images/logo-mark.svg"
+                    alt="website's logo"
+                  />
+                </div>
+                <div>
+                  <h2>Coding Conf</h2>
+                  <time id="date">placeholder</time> / Austin, TX
+                </div>
+              </div>
+
+              <div class="ticket-bottom-container">
+                <div>
+                  <img
+                    id="user-image"
+                    width="50px"
+                    height="50px"
+                    src="placeholder"
+                    alt=""
+                  />
+                </div>
+                <div>
+                  <h2 class="fullname">placeholder</h2>
+                  <div>
+                    <img src="./assets/images/icon-github.svg" alt="" />
+                    <span id="username">Placeholder</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </template>
+
+    <script src="./javascript/main.js"></script>
+  </body>
+</html>
